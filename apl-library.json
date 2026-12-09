@@ -1,20 +1,20 @@
 {
-  "name": "tlslite_ng",
-  "package": "tlslite-ng",
-  "version": "1.0.0",
-  "title": "مكتبة tlslite_ng — مكتبة tlslite للغة APL للغة APL",
-  "description": "مكتبة tlslite للغة APL. كلمات عربية للغة APL تلف حزمة tlslite.",
-  "entry": "tlslite_ng_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tlslite-ng"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tlslite_ng"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tlslite_ng"
+ "name": "tlslite_ng",
+ "package": "tlslite-ng",
+ "version": "1.0.0",
+ "title": "مكتبة tlslite_ng للغة APL",
+ "description": "مكتبة tlslite للغة APL. كلمات عربية للغة APL تلف حزمة tlslite.",
+ "entry": "tlslite_ng_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tlslite-ng"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tlslite_ng"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tlslite_ng"
 }
