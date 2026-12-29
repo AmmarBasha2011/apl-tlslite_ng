@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tlslite_ng للغة APL
 
 مكتبة tlslite للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tlslite`.
